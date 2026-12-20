@@ -5,6 +5,9 @@
  *
  * Set these in the page BEFORE including this file:
  *   $title        Page title, e.g. "FAQs" (the site name is added automatically)
+ *   $seoTitle     Optional. The whole title for Google and sharing, used instead of
+ *                 $title + site name. Keep it to about 60 characters.
+ *   $breadcrumbs  Optional. ['/' => 'Home', '/the-guide' => 'The Guide', ...] for Google
  *   $description  One or two sentences for Google and social media (about 150 characters)
  *   $overPhoto    true when the page opens with a full-width photo: the header
  *                 then sits on top of the photo in light colours
@@ -13,7 +16,7 @@
  */
 require_once __DIR__ . '/config.php';
 
-$fullTitle   = (isset($title) && $title !== '') ? $title . ' | ' . $site['name'] : $site['name'] . ' | ' . $site['home_title'];
+$fullTitle   = (isset($seoTitle) && $seoTitle !== '') ? $seoTitle : ((isset($title) && $title !== '') ? $title . ' | ' . $site['name'] : $site['name'] . ' | ' . $site['home_title']);
 $description = $description ?? $site['description'];
 $canonical   = $site['url'] . (current_path() === '/' ? '/' : current_path());
 $shareImage  = $site['url'] . ($ogImage ?? $site['default_image']);
@@ -53,6 +56,7 @@ $cssVersion  = @filemtime(__DIR__ . '/../css/style.css') ?: 1;
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <meta name="theme-color" content="#471D26">
 <?php if (current_path() === '/') { include __DIR__ . '/structured-data.php'; } ?>
+<?php if (!empty($breadcrumbs)) { include __DIR__ . '/breadcrumbs.php'; } ?>
   <script src="/js/site.js" defer></script>
 </head>
 <body<?= $overPhoto ? ' class="over-photo"' : '' ?>>

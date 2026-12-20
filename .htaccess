@@ -19,6 +19,11 @@ RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
 # Keep private folders private (settings, content files, developer files).
 RewriteRule ^(includes|content|dev)(/|$) - [R=404,L]
 
+# One address per page: /faqs/ redirects to /faqs (the homepage / stays as it is).
+# Without this, Google sees two copies of every page. Real folders are left alone.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L,NE]
+
 # The 404 page (it sends a real "not found" status).
 ErrorDocument 404 /404.php
 

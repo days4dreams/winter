@@ -4,6 +4,7 @@
  * The photo grid takes any number of photos: add a line to $flatPhotos.
  */
 $title = 'The Flat: a one-bedroom flat in Gosforth';
+$seoTitle = "One-Bedroom Flat for Long Stays in Gosforth | Winter's Nook";   // the title for Google and sharing
 $description = "Inside Winter's Nook: a one-bedroom upstairs flat in Gosforth, Newcastle, with a king-size bed, full kitchen, washing machine and Wi-Fi.";
 require __DIR__ . '/includes/content.php';
 require __DIR__ . '/includes/head.php';

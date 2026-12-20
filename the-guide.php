@@ -20,7 +20,10 @@ if ($slug !== '' && $post === null) {
 /* ---------------------------------------------------------------- */
 if ($post !== null):
     $title = $post['title'];
+    $seoTitle = $post['seo_title'] ?? '';   // the title for Google, set in the post's file
     $description = $post['summary'];
+    $plainTitle = html_entity_decode(strip_tags(markdown_line($post['title'])), ENT_QUOTES, 'UTF-8');
+    $breadcrumbs = ['/' => 'Home', '/the-guide' => 'The Guide', $post['url'] => $plainTitle];
     if (preg_match('#^/images/#', $post['image']) && is_file(__DIR__ . $post['image'])) {
         $ogImage = $post['image'];
         $ogImageAlt = $post['image_alt'];
@@ -96,6 +99,7 @@ $posts = ($category !== '') ? guide_posts_in($category) : guide_posts();
 $ogImage = '/images/photos/gosforth.jpg';
 $ogImageAlt = 'Gosforth High Street';
 $title = ($category !== '') ? $guideCategories[$category] . ' | The Guide' : 'The Guide: living in Gosforth';
+$seoTitle = ($category === '') ? "Living in Gosforth: Local Guide | Winter's Nook" : '';   // the title for Google and sharing
 $description = "Our guide to Gosforth and Newcastle: getting around, where to eat and drink, shopping, keeping fit and news from Winter's Nook.";
 $overPhoto = true;
 require __DIR__ . '/includes/head.php';

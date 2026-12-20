@@ -1,5 +1,6 @@
 ---
 title: Living in Gosforth for a while
+seo_title: Living in Gosforth for a While | Winter's Nook
 date: 2026-11-20
 category: get-to-know
 summary: Shopping, keeping fit, getting your hair cut and finding a quiet place to work: the everyday essentials near Winter's Nook.

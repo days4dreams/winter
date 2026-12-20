@@ -1,5 +1,6 @@
 ---
 title: Eating and drinking in Gosforth
+seo_title: Eating and Drinking in Gosforth | Winter's Nook
 date: 2026-11-22
 category: local-area
 summary: Our favourite cafés, pubs and restaurants within a few minutes of Winter's Nook, and a few more in Jesmond.

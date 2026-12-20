@@ -31,6 +31,8 @@ while read -r url; do [ -n "$url" ] && check "$url" 200; done < dev/urls.txt
 check /sitemap.xml 200
 check /robots.txt 200
 check /this-page-does-not-exist 404
+check /faqs/ 301   # trailing slash redirects to /faqs
+check /enquire/ 301
 check /the-guide/no-such-post 404
 check /includes/config.php 404   # private folders stay private
 check /content/faqs.md 404

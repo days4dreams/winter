@@ -5,6 +5,7 @@
  * Until a photo file with that name is in images/photos/, the placeholder shows.
  */
 $title = '';   // the homepage uses the site name and tagline as its title
+$seoTitle = "Long Stays in Gosforth, Newcastle | Winter's Nook";   // the title for Google and sharing
 $description = "A one-bedroom flat in Gosforth, Newcastle, for longer stays: parking, Wi-Fi and a washer, ten minutes' walk from the Metro and the High Street.";
 $overPhoto = true;
 require __DIR__ . '/includes/content.php';
