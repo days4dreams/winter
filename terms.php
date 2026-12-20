@@ -4,6 +4,7 @@
  * Headings are <h2>, paragraphs <p>, lists <ul><li>.
  */
 $title = 'Terms';
+$seoTitle = "Booking Terms | Winter's Nook";   // the title for Google and sharing
 $description = "Booking terms for Winter's Nook: check-in times, payment, cancellations, the parking permit deposit and house rules.";
 $ogImage = '/images/photos/living-room.jpg';
 $ogImageAlt = "The living room at Winter's Nook";

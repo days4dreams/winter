@@ -8,6 +8,8 @@
 # Lines starting with # are notes and are ignored.
 
 title: The headline of the post
+# The title for Google and sharing (about 60 characters, site name last)
+seo_title: The headline, with the place name | Site name
 # Newest posts appear first on The Guide
 date: 2026-11-21
 # One of: get-to-know, local-area, news (set in includes/config.php)

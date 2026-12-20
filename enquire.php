@@ -7,6 +7,7 @@
  * The form's wording and choices are written straight in below: edit them here.
  */
 $title = 'Enquire about your stay';
+$seoTitle = "Enquire: Long Stays in Gosforth | Winter's Nook";   // the title for Google and sharing
 $description = "Get in touch with Lauren and David about staying at Winter's Nook in Gosforth: dates, longer stays, parking permits and more.";
 $ogImage = '/images/photos/kitchen.jpg';
 $ogImageAlt = "The kitchen at Winter's Nook";

@@ -1,5 +1,6 @@
 ---
 title: Green is good at Winter's Nook
+seo_title: Green Stays in Gosforth | Winter's Nook
 date: 2026-11-18
 category: get-to-know
 summary: Small ways we look after the planet at Winter's Nook, and how you can join in during your stay.

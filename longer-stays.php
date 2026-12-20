@@ -6,6 +6,7 @@
  * The questions near the bottom come from content/faqs.md (those marked "show on: long").
  */
 $title = 'Longer stays in Gosforth, Newcastle';
+$seoTitle = "Monthly & Long Stays in Newcastle | Winter's Nook";   // the title for Google and sharing
 $description = "Monthly and weekly stays at Winter's Nook in Gosforth: a one-bedroom flat for NHS staff, contractors, students and people between homes.";
 $overPhoto = true;
 require __DIR__ . '/includes/content.php';

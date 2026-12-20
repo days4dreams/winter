@@ -6,18 +6,20 @@
  * $review = 'long'; (for example) before including this file;
  * without that, the first one is shown.
  * Wording: put the words to stress in <em>…</em>. Change the photo by
- * changing its path.
+ * changing its path, and describe the photo in 'alt'.
  */
 $reviews = [
     'home' => [
         'text'  => 'Very sweet people and <em>a lovely home</em> for a short stay.',
         'name'  => 'Anvita, September 2026',
         'photo' => '/images/photos/living-room.jpg',
+        'alt'   => "The living room at Winter's Nook",
     ],
     'long' => [
         'text'  => 'Thank you so much for the use of Poplar Place&hellip; It has been <em>very cosy and welcoming.</em>',
         'name'  => 'Sally, October 2026',
         'photo' => '/images/photos/bedroom.jpg',
+        'alt'   => "The bedroom at Winter's Nook",
     ],
 ];
 $shown = $reviews[$review ?? 'home'] ?? reset($reviews);
@@ -26,7 +28,7 @@ if (!$shown) {
 }
 ?>
 <section class="band torn-photo review">
-  <?= content_image($shown['photo'], '', 'review-photo') ?>
+  <?= content_image($shown['photo'], $shown['alt'] ?? '', 'review-photo') ?>
   <div class="wrap">
     <figure class="review-card">
       <blockquote><?= $shown['text'] /* may contain <em> for italics */ ?></blockquote>

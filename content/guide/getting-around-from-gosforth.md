@@ -1,5 +1,6 @@
 ---
 title: Getting around from Gosforth
+seo_title: Getting Around Gosforth and Newcastle | Winter's Nook
 date: 2026-11-24
 category: local-area
 summary: Metro, buses, walking and parking: how to get to work, uni and the city from Winter's Nook.

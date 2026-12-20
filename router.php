@@ -25,6 +25,13 @@ if (preg_match('#^/google[0-9a-f]+\.html$#', $path) && is_file($root . $path)) {
     return false;
 }
 
+// One address per page: /faqs/ redirects to /faqs (same as .htaccess).
+if ($path !== '/' && substr($path, -1) === '/' && !is_dir($root . $path)) {
+    $query = parse_url($_SERVER['REQUEST_URI'], PHP_URL_QUERY);
+    header('Location: ' . rtrim($path, '/') . ($query ? '?' . $query : ''), true, 301);
+    return true;
+}
+
 // Old addresses ending in .html or .php redirect to the clean address.
 if (preg_match('#^/(.+?)\.(html|php)$#', $path, $m) && $path !== '/router.php') {
     header('Location: ' . (($m[1] === 'index') ? '/' : '/' . $m[1]), true, 301);

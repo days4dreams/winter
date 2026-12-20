@@ -4,6 +4,7 @@
  * the whole site); this page shows all of them, in their groups.
  */
 $title = 'FAQs';
+$seoTitle = "FAQs: Long Stays in Gosforth | Winter's Nook";   // the title for Google and sharing
 $description = "Answers to common questions about staying at Winter's Nook in Gosforth: check-in, parking permits, the flat, longer stays and getting around.";
 $ogImage = '/images/photos/living-room.jpg';
 $ogImageAlt = "The living room at Winter's Nook";
